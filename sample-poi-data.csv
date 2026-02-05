@@ -1,0 +1,15 @@
+# Sample POI Data for Testing
+
+# Use this file to test bulk upload functionality
+# Format: name,category,latitude,longitude,description,address,contact
+
+Central Park,park,40.785091,-73.968285,Famous public park in Manhattan,New York NY 10024,+1-212-310-6600
+Mount Sinai Hospital,hospital,40.790278,-73.953056,Academic medical center,1468 Madison Ave New York NY,+1-212-241-6500
+Metropolitan Museum,other,40.779437,-73.963244,World-renowned art museum,1000 5th Ave New York NY,+1-212-535-7710
+Grand Central Station,other,40.752726,-73.977229,Historic train station,89 E 42nd St New York NY,+1-212-340-2583
+Times Square,other,40.758896,-73.985130,Commercial and entertainment hub,Manhattan NY 10036,+1-212-768-1560
+Shake Shack,restaurant,40.741112,-73.988051,Popular burger restaurant,Madison Square Park New York,+1-212-889-6600
+Chase Bank ATM,bank,40.748817,-73.985428,24/7 ATM services,350 5th Ave New York,+1-800-935-9935
+The Plaza Hotel,hotel,40.764464,-73.974644,Luxury hotel,768 5th Ave New York,+1-212-759-3000
+PS 6 Lillie D Blake,school,40.776111,-73.958889,Public elementary school,45 E 81st St New York,+1-212-734-7927
+Bryant Park,park,40.753596,-73.983233,Public park behind library,New York NY 10018,+1-212-768-4242
